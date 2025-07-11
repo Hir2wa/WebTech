@@ -95,3 +95,4 @@ public class Student {
 }
 
 // Feature: Implement student search functionality
+// Performance: Optimize database indexing
