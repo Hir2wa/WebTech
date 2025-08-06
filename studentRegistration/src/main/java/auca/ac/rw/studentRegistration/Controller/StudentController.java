@@ -62,3 +62,4 @@ public class StudentController {
 // Chore: Clean up unused imports
 // Chore: Update Maven dependencies // CI/CD: Update Maven dependencies
 // Chore: Clean up unused imports
+// Style: Apply consistent coding standards
