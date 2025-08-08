@@ -13,3 +13,4 @@ public class StudentRegistrationMangementSystemApplication {
 }
 
 // Security: Add input validation and sanitization
+// Refactor: Optimize database queries
