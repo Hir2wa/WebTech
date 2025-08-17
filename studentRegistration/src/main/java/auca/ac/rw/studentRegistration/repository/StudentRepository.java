@@ -15,3 +15,4 @@ public interface StudentRepository extends JpaRepository<Student, Long> {
 // Performance: Optimize database indexing
 // Chore: Update Maven dependencies // CI/CD: Update Maven dependencies
 // Test: Add unit tests for student service
+// Documentation: Add README with setup instructions
