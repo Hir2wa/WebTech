@@ -40,3 +40,4 @@ public class StudentService {
 }
 
 // CI/CD: Update build configuration
+// Test: Add unit tests for student service
