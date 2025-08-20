@@ -65,3 +65,4 @@ public class StudentController {
 // Style: Apply consistent coding standards
 // Chore: Clean up unused imports
 // Test: Add automated testing pipeline // CI/CD: Add automated testing pipeline
+// CI/CD: Update build configuration
