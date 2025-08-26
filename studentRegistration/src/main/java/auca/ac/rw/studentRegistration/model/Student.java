@@ -98,3 +98,4 @@ public class Student {
 // Performance: Optimize database indexing
 // Documentation: Add README with setup instructions
 // Chore: Clean up unused imports
+// CI/CD: Update build configuration
