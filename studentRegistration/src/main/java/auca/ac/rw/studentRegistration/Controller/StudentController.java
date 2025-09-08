@@ -67,3 +67,4 @@ public class StudentController {
 // Test: Add automated testing pipeline // CI/CD: Add automated testing pipeline
 // CI/CD: Update build configuration
 // CI/CD: Update build configuration
+// Refactor: Extract common utility methods
