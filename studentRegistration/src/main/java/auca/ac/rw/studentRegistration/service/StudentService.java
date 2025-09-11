@@ -43,3 +43,4 @@ public class StudentService {
 // Test: Add unit tests for student service
 // Fix: Resolve database connection issues
 // Chore: Clean up unused imports
+// Test: Add integration tests
