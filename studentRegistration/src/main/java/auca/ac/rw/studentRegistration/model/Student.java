@@ -99,3 +99,4 @@ public class Student {
 // Documentation: Add README with setup instructions
 // Chore: Clean up unused imports
 // CI/CD: Update build configuration
+// Test: Add automated testing pipeline // CI/CD: Add automated testing pipeline
