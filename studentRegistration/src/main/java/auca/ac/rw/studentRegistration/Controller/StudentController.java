@@ -72,3 +72,4 @@ public class StudentController {
 // Fix: Resolve database connection issues
 // Test: Add automated testing pipeline // CI/CD: Add automated testing pipeline
 // Performance: Optimize database indexing
+// Test: Add unit tests for student service
