@@ -17,3 +17,4 @@ public class StudentRegistrationMangementSystemApplication {
 // Chore: Update Maven dependencies // CI/CD: Update Maven dependencies
 // Feature: Implement student search functionality
 // Security: Implement authentication
+// Style: Apply consistent coding standards
