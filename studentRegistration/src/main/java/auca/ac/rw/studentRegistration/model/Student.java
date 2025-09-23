@@ -100,3 +100,4 @@ public class Student {
 // Chore: Clean up unused imports
 // CI/CD: Update build configuration
 // Test: Add automated testing pipeline // CI/CD: Add automated testing pipeline
+// Test: Add unit tests for student service
