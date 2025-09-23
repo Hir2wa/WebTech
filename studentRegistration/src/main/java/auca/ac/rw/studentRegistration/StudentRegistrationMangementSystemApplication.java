@@ -18,3 +18,4 @@ public class StudentRegistrationMangementSystemApplication {
 // Feature: Implement student search functionality
 // Security: Implement authentication
 // Style: Apply consistent coding standards
+// CI/CD: Update build configuration
