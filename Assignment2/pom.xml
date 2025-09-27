@@ -58,3 +58,4 @@
 // Performance: Optimize database indexing
 // Test: Add integration tests
 // Style: Apply consistent coding standards
+// Refactor: Extract common utility methods
