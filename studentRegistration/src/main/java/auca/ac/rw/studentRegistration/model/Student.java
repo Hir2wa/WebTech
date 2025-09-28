@@ -101,3 +101,4 @@ public class Student {
 // CI/CD: Update build configuration
 // Test: Add automated testing pipeline // CI/CD: Add automated testing pipeline
 // Test: Add unit tests for student service
+// Chore: Update Maven dependencies // CI/CD: Update Maven dependencies
