@@ -52,3 +52,4 @@ public class CalculatorServlet extends HttpServlet {
 // Style: Apply consistent coding standards
 // Documentation: Update API documentation
 // Style: Improve code formatting and structure
+// Test: Add unit tests for student service
