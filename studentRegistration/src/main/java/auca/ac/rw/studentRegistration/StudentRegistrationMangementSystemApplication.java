@@ -19,3 +19,4 @@ public class StudentRegistrationMangementSystemApplication {
 // Security: Implement authentication
 // Style: Apply consistent coding standards
 // CI/CD: Update build configuration
+// Test: Add integration tests
