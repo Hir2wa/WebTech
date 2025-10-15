@@ -20,3 +20,4 @@ public interface StudentRepository extends JpaRepository<Student, Long> {
 // Documentation: Add README with setup instructions
 // Refactor: Optimize database queries
 // CI/CD: Update build configuration
+// Fix: Resolve database connection issues
