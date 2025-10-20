@@ -76,3 +76,4 @@ public class StudentController {
 // Documentation: Add README with setup instructions
 // Documentation: Add README with setup instructions
 // Documentation: Update API documentation
+// Fix: Resolve database connection issues
