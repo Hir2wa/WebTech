@@ -20,3 +20,4 @@ public class StudentRegistrationMangementSystemApplication {
 // Style: Apply consistent coding standards
 // CI/CD: Update build configuration
 // Test: Add integration tests
+// CI/CD: Update build configuration
